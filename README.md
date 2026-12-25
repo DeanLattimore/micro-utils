@@ -6,9 +6,9 @@ rust project
 <!-- docs:deployment:9f02c078 -->
 ## Deployment
 
-The process below describes the usual rollout for micro-utils.
+A deployment should start from a tagged and tested revision.
 
-rust project
-
-- Check the startup log and the health endpoint.
+- Verify the service after restart.
+- Confirm the expected revision is running.
+- Record the deployment in the change log.
 <!-- /docs:deployment:9f02c078 -->
