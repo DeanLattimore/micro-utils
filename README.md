@@ -6,9 +6,8 @@ rust project
 <!-- docs:deployment:9f02c078 -->
 ## Deployment
 
-The process below describes the usual rollout for micro-utils.
+Roll out gradually and watch the logs before promoting a revision to every instance.
 
-rust project
-
-- Check the startup log and the health endpoint.
+- Build the artifact from the tagged revision.
+- Apply configuration changes before restarting the service.
 <!-- /docs:deployment:9f02c078 -->
